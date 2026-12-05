@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Quote Widgets – Wisdom for Home &amp; Lock Screen (iPhone &amp; iPad)</title>
+    <meta name="description" content="Free quote widgets for iPhone and iPad. 19 packs and 560+ quotes, 10 themes, 6 fonts, and your own quotes. No ads, no accounts, no tracking." />
+    <link rel="canonical" href="https://kylescheer.com/apps/quotewidget/" />
+    <link rel="icon" type="image/png" href="resources/favicon.png" />
+    <link rel="apple-touch-icon" href="resources/favicon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kylescheer.com/apps/quotewidget/" />
+    <meta property="og:title" content="Daily Quote Widgets – Wisdom for Home &amp; Lock Screen" />
+    <meta property="og:description" content="Free quote widgets for iPhone and iPad. 19 packs, 560+ quotes, 10 themes. No ads, no accounts, no tracking." />
+    <meta property="og:image" content="https://kylescheer.com/apps/quotewidget/resources/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Daily Quote Widgets – Wisdom for Home &amp; Lock Screen" />
+    <meta name="twitter:description" content="Free quote widgets for iPhone and iPad. 19 packs, 560+ quotes, 10 themes. No ads, no accounts, no tracking." />
+    <meta name="twitter:image" content="https://kylescheer.com/apps/quotewidget/resources/og-image.png" />
+    <meta name="apple-itunes-app" content="app-id=6793314694" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Daily Quote Widgets",
+  "url": "https://kylescheer.com/apps/quotewidget/",
+  "description": "Free quote widgets for iPhone and iPad. 19 packs and 560+ quotes, 10 themes, 6 fonts, and your own quotes. No ads, no accounts, no tracking.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "iOS, iPadOS",
+  "downloadUrl": "https://apps.apple.com/app/id6793314694",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "image": "https://kylescheer.com/apps/quotewidget/resources/og-image.png",
+  "author": { "@type": "Person", "name": "Kyle Scheer", "url": "https://kylescheer.com/" }
+}
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/016db943e9.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Source+Serif+4:ital,wght@0,600;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --primary-color: #e8d4a2; /* Ink gold */
+        --secondary-color: #6ee7b7; /* Mint */
+        --background-start: #0e0d13;
+        --background-end: #2a2318;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: radial-gradient(circle at 50% 0%, var(--background-end) 0%, var(--background-start) 40%);
+        color: #e5e5e5;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+      .serif { font-family: "Source Serif 4", Georgia, serif; }
+      .phone {
+        width: 100%;
+        max-width: 320px;
+        aspect-ratio: 336 / 711;
+        border-radius: 40px;
+        padding: 8px;
+        background: #000;
+        position: relative;
+        z-index: 1;
+        box-sizing: border-box;
+        overflow: hidden;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 0 10px rgba(255, 255, 255, 0.05);
+      }
+      .phone-screen {
+        width: 100%;
+        height: 100%;
+        border-radius: 30px;
+        overflow: hidden;
+        background: #000;
+      }
+      .phone-screen video { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .animate-on-scroll { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+      .animate-on-scroll.is-visible { opacity: 1; transform: none; }
+      .scrollbar-hide { scrollbar-width: none; }
+      .scrollbar-hide::-webkit-scrollbar { display: none; }
+      .faq-content { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out; }
+      .faq-item.active .faq-toggle-icon { transform: rotate(180deg); }
+    </style>
+  </head>
+  <body class="selection:bg-[var(--primary-color)] selection:text-black">
+    <header class="sticky top-0 z-50 py-4 backdrop-blur-md border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+        <a href="#" class="flex items-center space-x-3">
+          <img src="resources/favicon.png" alt="" class="w-9 h-9 rounded-lg" />
+          <span class="text-xl font-bold tracking-tight text-white">Daily Quote Widgets</span>
+        </a>
+        <nav class="hidden md:flex gap-6 text-sm text-white/70 font-medium">
+          <a href="#features" class="hover:text-white">Features</a>
+          <a href="#support" class="hover:text-white">Support</a>
+          <a href="privacy.html" class="hover:text-white">Privacy</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="pt-16 pb-24 sm:pt-24 sm:pb-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center gap-12">
+          <div class="lg:w-1/2 text-center lg:text-left animate-on-scroll">
+            <p class="inline-block mb-6 px-3 py-1 rounded-full border border-[var(--secondary-color)]/40 text-[var(--secondary-color)] text-xs font-semibold tracking-widest">
+              100% FREE · NO ADS · NO TRACKING
+            </p>
+            <h1 class="serif text-4xl md:text-6xl leading-tight text-white mb-6">
+              Wisdom for your <span class="text-[var(--primary-color)]">Home &amp; Lock Screen</span>
+            </h1>
+            <p class="text-xl text-white/70 mb-10 max-w-lg mx-auto lg:mx-0">
+              Beautiful quote widgets for iPhone and iPad. Pick from 19 packs and 560+ quotes, or write your own, and give every widget its own look.
+            </p>
+            <a href="https://apps.apple.com/us/app/free-daily-quote-widgets/id6793314694" target="_blank" class="inline-block">
+              <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" style="height: 52px" />
+            </a>
+          </div>
+          <div class="lg:w-1/2 flex justify-center animate-on-scroll">
+            <div class="phone">
+              <div class="phone-screen">
+                <video
+                  src="resources/quotewidget.mp4"
+                  aria-label="Quote widgets in Parchment, Forest, Ink and Sky themes on an iPhone Home Screen"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                ></video>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="py-20 sm:py-28 bg-white/5 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="serif text-4xl text-white text-center mb-16 animate-on-scroll">Every widget, your way</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="p-8 rounded-2xl bg-white/5 border border-white/10 animate-on-scroll">
+              <div class="text-[var(--primary-color)] text-4xl mb-4"><i class="fa-solid fa-book-open"></i></div>
+              <h3 class="text-xl font-bold text-white mb-2">19 packs, 560+ quotes</h3>
+              <p class="text-white/70 text-sm">Stoicism, poetry, nature, resilience, film, fun facts, dad jokes and more. Add your own quotes and packs too.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-white/5 border border-white/10 animate-on-scroll">
+              <div class="text-[var(--primary-color)] text-4xl mb-4"><i class="fa-solid fa-palette"></i></div>
+              <h3 class="text-xl font-bold text-white mb-2">10 themes, 6 fonts</h3>
+              <p class="text-white/70 text-sm">Automatic, Ink, Parchment, Paper, Sand, Sky, Forest, Slate, Ember and Midnight, in serif, italic, sans, mono, rounded or heavy type.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-white/5 border border-white/10 animate-on-scroll">
+              <div class="text-[var(--primary-color)] text-4xl mb-4"><i class="fa-solid fa-sliders"></i></div>
+              <h3 class="text-xl font-bold text-white mb-2">Set each widget on its own</h3>
+              <p class="text-white/70 text-sm">Choose packs, theme, font and how often it changes: daily, every 6 hours, or every tap. Small, medium, large and Lock Screen sizes.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-white/5 border border-white/10 animate-on-scroll">
+              <div class="text-[var(--primary-color)] text-4xl mb-4"><i class="fa-solid fa-lock"></i></div>
+              <h3 class="text-xl font-bold text-white mb-2">Private by design</h3>
+              <p class="text-white/70 text-sm">No ads, accounts or tracking. Your quotes stay on your device and sync through your own iCloud.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="py-20 sm:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="serif text-4xl text-white text-center mb-16 animate-on-scroll">A look inside</h2>
+          <div class="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-4 scrollbar-hide lg:justify-center">
+            <figure class="flex-shrink-0 w-64 md:w-72 snap-center">
+              <img src="resources/1.jpeg" alt="Home Screen widgets" loading="lazy" class="rounded-3xl border border-white/10" />
+              <figcaption class="mt-3 text-center text-white/70 text-sm">Home Screen widgets</figcaption>
+            </figure>
+            <figure class="flex-shrink-0 w-64 md:w-72 snap-center">
+              <img src="resources/2.jpeg" alt="Pack library" loading="lazy" class="rounded-3xl border border-white/10" />
+              <figcaption class="mt-3 text-center text-white/70 text-sm">Turn packs on and off</figcaption>
+            </figure>
+            <figure class="flex-shrink-0 w-64 md:w-72 snap-center">
+              <img src="resources/3.jpeg" alt="Ember theme preview" loading="lazy" class="rounded-3xl border border-white/10" />
+              <figcaption class="mt-3 text-center text-white/70 text-sm">Try every theme and font</figcaption>
+            </figure>
+            <figure class="flex-shrink-0 w-64 md:w-72 snap-center">
+              <img src="resources/4.jpeg" alt="Large Parchment widget preview" loading="lazy" class="rounded-3xl border border-white/10" />
+              <figcaption class="mt-3 text-center text-white/70 text-sm">Small to large</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="support" class="py-20 sm:py-28 bg-white/5 border-y border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-12 animate-on-scroll">
+            <h2 class="serif text-4xl text-white mb-4">Support</h2>
+            <p class="text-white/70">Questions, bugs or ideas? Email <a href="mailto:scheerapps@gmail.com?subject=Daily%20Quote%20Widgets" class="text-[var(--primary-color)] hover:underline">scheerapps@gmail.com</a>. I read every message.</p>
+          </div>
+          <div class="space-y-4">
+            <div class="faq-item border border-white/10 rounded-lg">
+              <button class="faq-toggle w-full flex justify-between items-center p-5 text-left font-semibold text-white hover:bg-white/5">
+                <span>How do I add a widget?</span><i class="fa-solid fa-chevron-down text-sm faq-toggle-icon transition-transform"></i>
+              </button>
+              <div class="faq-content"><p class="p-5 pt-0 text-white/70">Touch and hold an empty spot on your Home Screen, tap Edit, then Add Widget, and search for the app. For the Lock Screen, touch and hold the Lock Screen, tap Customize, then add it below the clock.</p></div>
+            </div>
+            <div class="faq-item border border-white/10 rounded-lg">
+              <button class="faq-toggle w-full flex justify-between items-center p-5 text-left font-semibold text-white hover:bg-white/5">
+                <span>How do I change one widget's packs, theme or font?</span><i class="fa-solid fa-chevron-down text-sm faq-toggle-icon transition-transform"></i>
+              </button>
+              <div class="faq-content"><p class="p-5 pt-0 text-white/70">Touch and hold the widget and tap Edit Widget. Each widget has its own packs, color theme, font, alignment and quote frequency (daily, every 6 hours, or every tap). The Preview tab in the app lets you try looks without changing your widgets.</p></div>
+            </div>
+            <div class="faq-item border border-white/10 rounded-lg">
+              <button class="faq-toggle w-full flex justify-between items-center p-5 text-left font-semibold text-white hover:bg-white/5">
+                <span>Can I add my own quotes?</span><i class="fa-solid fa-chevron-down text-sm faq-toggle-icon transition-transform"></i>
+              </button>
+              <div class="faq-content"><p class="p-5 pt-0 text-white/70">Yes. Tap + in the Library to make your own pack and add quotes to it. Your packs show under My Packs and can be picked in any widget.</p></div>
+            </div>
+            <div class="faq-item border border-white/10 rounded-lg">
+              <button class="faq-toggle w-full flex justify-between items-center p-5 text-left font-semibold text-white hover:bg-white/5">
+                <span>Do my quotes sync between devices?</span><i class="fa-solid fa-chevron-down text-sm faq-toggle-icon transition-transform"></i>
+              </button>
+              <div class="faq-content"><p class="p-5 pt-0 text-white/70">Yes, through your own iCloud account when iCloud is on for the app. Nothing goes through my servers. I don't run any.</p></div>
+            </div>
+            <div class="faq-item border border-white/10 rounded-lg">
+              <button class="faq-toggle w-full flex justify-between items-center p-5 text-left font-semibold text-white hover:bg-white/5">
+                <span>Is my data private?</span><i class="fa-solid fa-chevron-down text-sm faq-toggle-icon transition-transform"></i>
+              </button>
+              <div class="faq-content"><p class="p-5 pt-0 text-white/70">Yes. The app collects no data. It has no ads, accounts, analytics or tracking. See the <a href="privacy.html" class="text-[var(--primary-color)] hover:underline">Privacy Policy</a>.</p></div>
+            </div>
+            <div class="faq-item border border-white/10 rounded-lg">
+              <button class="faq-toggle w-full flex justify-between items-center p-5 text-left font-semibold text-white hover:bg-white/5">
+                <span>Is it really free?</span><i class="fa-solid fa-chevron-down text-sm faq-toggle-icon transition-transform"></i>
+              </button>
+              <div class="faq-content"><p class="p-5 pt-0 text-white/70">Yes. No ads, no subscriptions, no locked features. If you enjoy it, you can <a href="https://ko-fi.com/scheerapps" target="_blank" class="text-[var(--primary-color)] hover:underline">buy me an apple on Ko-fi</a>, leave a rating, or share it with a friend.</p></div>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-12">
+            <a href="mailto:scheerapps@gmail.com?subject=Daily%20Quote%20Widgets" class="inline-flex items-center gap-2 px-6 py-3 bg-[var(--primary-color)] text-gray-900 font-bold rounded-lg hover:opacity-80">
+              <i class="fa-solid fa-comment-dots"></i> Send Feedback
+            </a>
+            <a href="https://ko-fi.com/scheerapps" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 border border-[var(--primary-color)] text-[var(--primary-color)] font-bold rounded-lg hover:bg-[var(--primary-color)]/10">
+              <i class="fa-solid fa-apple-whole"></i> Buy Me an Apple
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-12">
+      <div class="max-w-7xl mx-auto px-4 text-center text-sm text-white/50">
+        <p>&copy; 2026 Kyle Scheer LLC. All rights reserved.</p>
+        <p class="mt-2">Built by <a href="https://kylescheer.com" target="_blank" class="text-white/70 hover:text-[var(--primary-color)]">Kyle Scheer</a>.</p>
+        <div class="mt-4 flex flex-wrap justify-center gap-6">
+          <a href="mailto:scheerapps@gmail.com" class="text-white/70 hover:text-[var(--primary-color)]">Email</a>
+          <a href="https://ko-fi.com/scheerapps" target="_blank" class="text-white/70 hover:text-[var(--primary-color)]">Ko-fi</a>
+          <a href="https://www.reddit.com/user/soccerkyle1" target="_blank" class="text-white/70 hover:text-[var(--primary-color)]">Reddit</a>
+          <a href="https://www.producthunt.com/@scheerapps" target="_blank" class="text-white/70 hover:text-[var(--primary-color)]">Product Hunt</a>
+          <a href="privacy.html" class="text-white/70 hover:text-[var(--primary-color)]">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => entries.forEach((e) => {
+          if (e.isIntersecting) { e.target.classList.add("is-visible"); observer.unobserve(e.target); }
+        }),
+        { threshold: 0.1 }
+      );
+      document.querySelectorAll(".animate-on-scroll").forEach((el) => observer.observe(el));
+
+      document.querySelectorAll(".faq-toggle").forEach((button) => {
+        button.addEventListener("click", () => {
+          const item = button.closest(".faq-item");
+          const open = item.classList.contains("active");
+          document.querySelectorAll(".faq-item.active").forEach((i) => {
+            i.classList.remove("active");
+            i.querySelector(".faq-content").style.maxHeight = null;
+          });
+          if (!open) {
+            item.classList.add("active");
+            const c = item.querySelector(".faq-content");
+            c.style.maxHeight = c.scrollHeight + "px";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
