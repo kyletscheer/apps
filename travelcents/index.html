@@ -242,6 +242,42 @@
         </div>
       </section>
 
+      <!-- Promo video: widescreen on larger screens, vertical on phones. Loads and plays only while on screen. -->
+      <section id="promo" class="py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white text-center mb-10">See it in 30 seconds</h2>
+          <video
+            id="promo-video"
+            data-wide="resources/promo-wide"
+            data-tall="resources/promo-tall"
+            muted loop playsinline controls preload="none"
+            aria-label="TravelCents promo video, no sound"
+            style="display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 20px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);"
+          ></video>
+        </div>
+        <script>
+          (() => {
+            const v = document.getElementById("promo-video");
+            const tall = matchMedia("(max-width: 640px)").matches;
+            const base = tall ? v.dataset.tall : v.dataset.wide;
+            v.style.aspectRatio = tall ? "9 / 16" : "16 / 9";
+            if (tall) v.style.maxWidth = "360px";
+            v.poster = base + ".jpg";
+            const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+            const load = () => { if (!v.src) v.src = base + ".mp4"; };
+            if (calm || !("IntersectionObserver" in window)) { load(); return; }
+            let paused = false; // stays paused if the visitor pauses it
+            let auto = false;
+            v.addEventListener("pause", () => { if (!auto) paused = true; auto = false; });
+            v.addEventListener("play", () => { paused = false; });
+            new IntersectionObserver(([e]) => {
+              if (e.isIntersecting) { load(); if (!paused) v.play().catch(() => {}); }
+              else if (!v.paused) { auto = true; v.pause(); }
+            }, { threshold: 0.25 }).observe(v);
+          })();
+        </script>
+      </section>
+
       <section
         id="mission"
         class="py-24 sm:py-32 bg-white/5 border-t border-white/10"
