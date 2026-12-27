@@ -334,20 +334,18 @@
               <div
                 class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center"
               >
-                <!-- TODO: Replace href="#" with the App Store URL once Lokal is live,
-                     e.g. https://apps.apple.com/app/idXXXXXXXXXX, and remove the "Coming soon" note. -->
                 <a
-                  href="#"
-                  data-todo="app-store-link"
+                  href="https://apps.apple.com/app/id6851766647"
+                  target="_blank"
+                  rel="noopener"
                   class="inline-flex flex-col items-center justify-center"
-                  aria-label="Download Lokal on the App Store (coming soon)"
+                  aria-label="Download Lokal on the App Store"
                 >
                   <img
                     src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
                     alt="Download on the App Store"
                     style="height: 52px; display: block"
                   />
-                  <span class="mt-1 text-xs text-[var(--muted)]">Coming soon</span>
                 </a>
                 <a
                   href="#features"
@@ -732,19 +730,18 @@
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <!-- TODO: Replace href="#" with the App Store URL once Lokal is live, and remove the "Coming soon" note. -->
             <a
-              href="#"
-              data-todo="app-store-link"
+              href="https://apps.apple.com/app/id6851766647"
+              target="_blank"
+              rel="noopener"
               class="inline-flex flex-col items-center justify-center"
-              aria-label="Download Lokal on the App Store (coming soon)"
+              aria-label="Download Lokal on the App Store"
             >
               <img
                 src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
                 alt="Download on the App Store"
                 style="height: 52px; display: block"
               />
-              <span class="mt-1 text-xs text-[var(--muted)]">Coming soon</span>
             </a>
           </div>
         </div>
@@ -840,12 +837,6 @@
           });
         });
 
-        // App Store link is not live yet; keep the placeholder from jumping to the top.
-        document.querySelectorAll('[data-todo="app-store-link"]').forEach((a) => {
-          if (a.getAttribute("href") === "#") {
-            a.addEventListener("click", (e) => e.preventDefault());
-          }
-        });
       });
 
       // Gentle float on the hero phone (skipped when reduced motion is on)
