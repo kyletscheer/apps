@@ -179,7 +179,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--primary-color);outl
 <section id="gallery" class="py-20 sm:py-28 bg-white/5 border-t border-white/10">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-4xl font-extrabold text-white text-center mb-12 animate-on-scroll">See it in action</h2>
-    <div id="gallery-row" class="flex overflow-x-scroll snap-x snap-mandatory space-x-6 pb-4 scrollbar-hide"></div>
+    <div id="gallery-row" class="flex overflow-x-scroll snap-x snap-mandatory space-x-6 pb-4 scrollbar-hide">
+            <div class="flex-shrink-0 w-64 md:w-72 snap-center rounded-3xl overflow-hidden border border-white/10">
+              <img src="resources/shot-1.jpg" width="800" height="1738" loading="lazy" class="w-full h-auto" alt="Turn your run into a full-body workout. Random moves, right in the middle of your run." />
+            </div>
+            <div class="flex-shrink-0 w-64 md:w-72 snap-center rounded-3xl overflow-hidden border border-white/10">
+              <img src="resources/shot-2.jpg" width="800" height="1738" loading="lazy" class="w-full h-auto" alt="Run until the next move. Exercises come up at random intervals." />
+            </div>
+            <div class="flex-shrink-0 w-64 md:w-72 snap-center rounded-3xl overflow-hidden border border-white/10">
+              <img src="resources/shot-3.jpg" width="800" height="1738" loading="lazy" class="w-full h-auto" alt="Choose your focus. Pick muscle groups and a target time." />
+            </div>
+            <div class="flex-shrink-0 w-64 md:w-72 snap-center rounded-3xl overflow-hidden border border-white/10">
+              <img src="resources/shot-4.jpg" width="800" height="1738" loading="lazy" class="w-full h-auto" alt="Timers built in. For planks and other holds." />
+            </div>
+            <div class="flex-shrink-0 w-64 md:w-72 snap-center rounded-3xl overflow-hidden border border-white/10">
+              <img src="resources/shot-5.jpg" width="800" height="1738" loading="lazy" class="w-full h-auto" alt="Keep the moves you like. Turn any exercise on or off." />
+            </div>
+          </div>
   </div>
 </section>
  
@@ -223,10 +239,6 @@ const features=[
 ["fa-sliders","Make it yours","Set your interval range, turn exercises on or off, switch any exercise between reps and seconds, and add an optional target time."],
 ["fa-chart-line","Track progress","All-time stats, full workout history, a breakdown by exercise, and CSV export."]];
 document.getElementById("feature-grid").innerHTML=features.map(f=>`<div class="p-8 rounded-2xl bg-white/5 border border-white/10 animate-on-scroll"><div class="text-[var(--secondary-color)] text-5xl mb-4"><i class="fa-solid ${f[0]}"></i></div><h3 class="text-xl font-bold text-white mb-2">${f[1]}</h3><p class="text-white/70 text-sm">${f[2]}</p></div>`).join("");
- 
-// Screenshots load from resources/1.png ... resources/6.png, in this order
-const shots=["Pick your exercise focus","Variable run times","Random exercises","Built-in exercise timers","30 exercises","Customize to your needs"];
-document.getElementById("gallery-row").innerHTML=shots.map((s,i)=>`<div class="flex-shrink-0 w-72 md:w-80 snap-center relative rounded-3xl overflow-hidden shadow-2xl border border-white/10"><img src="resources/${i+1}.png" alt="${s}" loading="lazy" class="w-full h-auto" /><div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-4 flex items-end"><p class="text-white font-semibold text-lg">${s}</p></div></div>`).join("");
  
 const faqs=[
 ["Is it really free? How do you make money?","Yes. RandoRun has no ads and no locked features, and it will stay that way. I make apps because I want them to exist. If you enjoy it, you can say thanks on Ko-fi or by sharing the app."],
